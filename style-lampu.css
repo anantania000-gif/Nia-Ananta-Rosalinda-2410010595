@@ -1,0 +1,16 @@
+body { text-align: center; font-family: sans-serif;}
+#bohlam {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px auto;
+    border: 2px solid #000;
+    background-color: #f3f85c;
+    transition: all 0.3s;
+}
+
+.nyala {
+    background-color: #043b1e;
+    box-shadow: 0 0 40px #e65608;
+}
+button {padding: 10px 20px; font-size: 1em;}
