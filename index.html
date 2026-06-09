@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampu Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .lampu {
+            width: 150px;
+            height: 150px;
+            background-color: #555;
+            border-radius: 50%;
+            margin: 20px auto;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .nyala {
+            background-color: yellow;
+            box-shadow: 0 0 50px yellow;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Lampu Sederhana</h1>
+
+    <div id="lampu" class="lampu"></div>
+
+    <button onclick="nyalakan()">Nyalakan</button>
+    <button onclick="matikan()">Matikan</button>
+
+    <script>
+        const lampu = document.getElementById("lampu");
+
+        function nyalakan() {
+            lampu.classList.add("nyala");
+        }
+
+        function matikan() {
+            lampu.classList.remove("nyala");
+        }
+    </script>
+
+</body>
+</html>
